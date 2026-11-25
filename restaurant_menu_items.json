@@ -1,0 +1,27 @@
+{"_id": "MENU-010001", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.20"}, "restaurant_id": "REST-1001", "item_name": "Spicy Tuna Roll", "is_available": true}
+{"_id": "MENU-010002", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "18.01"}, "restaurant_id": "REST-1001", "item_name": "Classic Cheeseburger", "is_available": true}
+{"_id": "MENU-010003", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "14.69"}, "restaurant_id": "REST-1001", "item_name": "Veggie Burrito Bowl", "is_available": true}
+{"_id": "MENU-010004", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "17.25"}, "restaurant_id": "REST-1001", "item_name": "Beef Burrito", "is_available": true}
+{"_id": "MENU-010005", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "24.58"}, "restaurant_id": "REST-1001", "item_name": "Chicken Tikka Masala", "is_available": true}
+{"_id": "MENU-010006", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "19.88"}, "restaurant_id": "REST-1001", "item_name": "Pad Thai", "is_available": true}
+{"_id": "MENU-010007", "category": "starter", "is_vegetarian": false, "price": {"$numberDecimal": "10.07"}, "restaurant_id": "REST-1001", "item_name": "Caesar Salad", "is_available": true}
+{"_id": "MENU-010008", "category": "dessert", "is_vegetarian": true, "price": {"$numberDecimal": "6.64"}, "restaurant_id": "REST-1001", "item_name": "Gelato Scoop", "is_available": true}
+{"_id": "MENU-010009", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "9.61"}, "restaurant_id": "REST-1001", "item_name": "Churros", "is_available": true}
+{"_id": "MENU-010010", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "14.38"}, "restaurant_id": "REST-1001", "item_name": "Grilled Salmon Bowl", "is_available": true}
+{"_id": "MENU-010011", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.75"}, "restaurant_id": "REST-1001", "item_name": "Margherita Pizza", "is_available": false}
+{"_id": "MENU-010012", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "11.52"}, "restaurant_id": "REST-1001", "item_name": "New York Cheesecake", "is_available": true}
+{"_id": "MENU-010013", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "2.53"}, "restaurant_id": "REST-1001", "item_name": "Sparkling Water", "is_available": true}
+{"_id": "MENU-010014", "category": "starter", "is_vegetarian": true, "price": {"$numberDecimal": "10.21"}, "restaurant_id": "REST-1001", "item_name": "Chicken Wings", "is_available": true}
+{"_id": "MENU-010015", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.09"}, "restaurant_id": "REST-1001", "item_name": "Fettuccine Alfredo", "is_available": true}
+{"_id": "MENU-010016", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "15.01"}, "restaurant_id": "REST-1182", "item_name": "Grilled Salmon Bowl", "is_available": true}
+{"_id": "MENU-010017", "category": "drink", "is_vegetarian": true, "price": {"$numberDecimal": "2.68"}, "restaurant_id": "REST-1001", "item_name": "Iced Green Tea", "is_available": true}
+{"_id": "MENU-010018", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "21.76"}, "restaurant_id": "REST-1033", "item_name": "Grilled Salmon Bowl", "is_available": false}
+{"_id": "MENU-010019", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "16.27"}, "restaurant_id": "REST-1236", "item_name": "Classic Cheeseburger", "is_available": true}
+{"_id": "MENU-010020", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.26"}, "restaurant_id": "REST-1207", "item_name": "Veggie Burrito Bowl", "is_available": true}
+{"_id": "MENU-010021", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "20.14"}, "restaurant_id": "REST-1152", "item_name": "Margherita Pizza", "is_available": true}
+{"_id": "MENU-010022", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "10.24"}, "restaurant_id": "REST-1001", "item_name": "Tiramisu", "is_available": true}
+{"_id": "MENU-010023", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "21.78"}, "restaurant_id": "REST-1136", "item_name": "Chicken Tikka Masala", "is_available": true}
+{"_id": "MENU-010024", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "4.25"}, "restaurant_id": "REST-1001", "item_name": "Mango Lassi", "is_available": false}
+{"_id": "MENU-010025", "category": "starter", "is_vegetarian": true, "price": {"$numberDecimal": "9.92"}, "restaurant_id": "REST-1001", "item_name": "Bruschetta", "is_available": true}
+{"_id": "MENU-010026", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "4.85"}, "restaurant_id": "REST-1001", "item_name": "Fresh Lemonade", "is_available": true}
+{"_id": "MENU-010027", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "25.40"}, "restaurant_id": "REST-1086", "item_name": "Beef Burrito", "is_available": true}

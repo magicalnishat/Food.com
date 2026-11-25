@@ -1,0 +1,27 @@
+{"_id": "REV-010001", "rating": 5, "order_id": "ORD-153447", "restaurant_id": "REST-1051", "created_at": {"$date": "2025-09-27T00:43:15Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-027212"}
+{"_id": "REV-010002", "rating": 5, "order_id": "ORD-286743", "restaurant_id": "REST-1024", "created_at": {"$date": "2025-08-16T00:37:36Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-040238"}
+{"_id": "REV-010003", "rating": 5, "order_id": "ORD-276029", "restaurant_id": "REST-1076", "created_at": {"$date": "2026-02-19T18:16:26Z"}, "comment": "Hot and fresh, arrived right on time!", "customer_id": "CUST-062256"}
+{"_id": "REV-010004", "rating": 4, "order_id": "ORD-305819", "restaurant_id": "REST-1128", "created_at": {"$date": "2025-06-17T02:16:54Z"}, "comment": "Will definitely order from here again!", "customer_id": "CUST-026681"}
+{"_id": "REV-010005", "rating": 2, "order_id": "ORD-168369", "restaurant_id": "REST-1191", "created_at": {"$date": "2026-03-08T02:18:57Z"}, "customer_id": "CUST-025025"}
+{"_id": "REV-010006", "rating": 2, "order_id": "ORD-234024", "restaurant_id": "REST-1174", "created_at": {"$date": "2026-01-14T14:01:24Z"}, "comment": "Order was late and the food was cold.", "customer_id": "CUST-041888"}
+{"_id": "REV-010007", "rating": 5, "order_id": "ORD-388432", "restaurant_id": "REST-1074", "created_at": {"$date": "2025-10-17T20:53:29Z"}, "customer_id": "CUST-036498"}
+{"_id": "REV-010008", "rating": 2, "order_id": "ORD-380110", "restaurant_id": "REST-1161", "created_at": {"$date": "2026-02-27T04:03:15Z"}, "comment": "Disappointing quality for the price.", "customer_id": "CUST-015122"}
+{"_id": "REV-010009", "rating": 5, "order_id": "ORD-214406", "restaurant_id": "REST-1261", "created_at": {"$date": "2025-03-28T04:01:02Z"}, "comment": "Hot and fresh, arrived right on time!", "customer_id": "CUST-061000"}
+{"_id": "REV-010010", "rating": 5, "order_id": "ORD-282155", "restaurant_id": "REST-1198", "created_at": {"$date": "2025-10-23T19:36:49Z"}, "comment": "Will definitely order from here again!", "customer_id": "CUST-054924"}
+{"_id": "REV-010011", "rating": 4, "order_id": "ORD-414743", "restaurant_id": "REST-1128", "created_at": {"$date": "2025-03-17T22:49:14Z"}, "comment": "Delicious food and generous portions.", "customer_id": "CUST-013961"}
+{"_id": "REV-010012", "rating": 5, "order_id": "ORD-170621", "restaurant_id": "REST-1220", "created_at": {"$date": "2025-12-27T20:39:51Z"}, "customer_id": "CUST-037420"}
+{"_id": "REV-010013", "rating": 5, "order_id": "ORD-227101", "restaurant_id": "REST-1261", "created_at": {"$date": "2025-08-25T20:37:24Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-036103"}
+{"_id": "REV-010014", "rating": 4, "order_id": "ORD-398079", "restaurant_id": "REST-1208", "created_at": {"$date": "2025-12-25T16:32:36Z"}, "comment": "Delicious food and generous portions.", "customer_id": "CUST-041265"}
+{"_id": "REV-010015", "rating": 5, "order_id": "ORD-286963", "restaurant_id": "REST-1129", "created_at": {"$date": "2026-02-16T19:13:12Z"}, "comment": "Hot and fresh, arrived right on time!", "customer_id": "CUST-051919"}
+{"_id": "REV-010016", "rating": 5, "order_id": "ORD-415327", "restaurant_id": "REST-1091", "created_at": {"$date": "2025-10-05T22:27:22Z"}, "customer_id": "CUST-067434"}
+{"_id": "REV-010017", "rating": 5, "order_id": "ORD-221823", "restaurant_id": "REST-1080", "created_at": {"$date": "2025-01-15T00:21:29Z"}, "comment": "Hot and fresh, arrived right on time!", "customer_id": "CUST-032125"}
+{"_id": "REV-010018", "rating": 4, "order_id": "ORD-317681", "restaurant_id": "REST-1021", "created_at": {"$date": "2025-12-28T17:20:28Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-037113"}
+{"_id": "REV-010019", "rating": 5, "order_id": "ORD-393429", "restaurant_id": "REST-1112", "created_at": {"$date": "2025-12-26T01:37:51Z"}, "customer_id": "CUST-065160"}
+{"_id": "REV-010020", "rating": 5, "order_id": "ORD-127702", "restaurant_id": "REST-1201", "created_at": {"$date": "2025-05-26T15:01:54Z"}, "comment": "Delicious food and generous portions.", "customer_id": "CUST-062436"}
+{"_id": "REV-010021", "rating": 5, "order_id": "ORD-110662", "restaurant_id": "REST-1128", "created_at": {"$date": "2025-08-25T17:09:22Z"}, "customer_id": "CUST-067642"}
+{"_id": "REV-010022", "rating": 5, "order_id": "ORD-392017", "restaurant_id": "REST-1201", "created_at": {"$date": "2025-11-23T17:28:05Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-019623"}
+{"_id": "REV-010023", "rating": 5, "order_id": "ORD-226499", "restaurant_id": "REST-1258", "created_at": {"$date": "2025-10-27T02:38:52Z"}, "comment": "Great packaging and super fast delivery.", "customer_id": "CUST-037122"}
+{"_id": "REV-010024", "rating": 5, "order_id": "ORD-129838", "restaurant_id": "REST-1017", "created_at": {"$date": "2025-06-28T03:10:35Z"}, "customer_id": "CUST-055373"}
+{"_id": "REV-010025", "rating": 2, "order_id": "ORD-152688", "restaurant_id": "REST-1053", "created_at": {"$date": "2025-11-26T23:46:54Z"}, "comment": "Order was late and the food was cold.", "customer_id": "CUST-019927"}
+{"_id": "REV-010026", "rating": 4, "order_id": "ORD-191291", "restaurant_id": "REST-1048", "created_at": {"$date": "2025-07-01T07:43:50Z"}, "customer_id": "CUST-018076"}
+{"_id": "REV-010027", "rating": 4, "order_id": "ORD-114394", "restaurant_id": "REST-1129", "created_at": {"$date": "2025-08-11T21:47:27Z"}, "customer_id": "CUST-063223"}
