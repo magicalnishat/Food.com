@@ -1,27 +1,35 @@
-{"_id": "MENU-010001", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.20"}, "restaurant_id": "REST-1001", "item_name": "Spicy Tuna Roll", "is_available": true}
-{"_id": "MENU-010002", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "18.01"}, "restaurant_id": "REST-1001", "item_name": "Classic Cheeseburger", "is_available": true}
-{"_id": "MENU-010003", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "14.69"}, "restaurant_id": "REST-1001", "item_name": "Veggie Burrito Bowl", "is_available": true}
-{"_id": "MENU-010004", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "17.25"}, "restaurant_id": "REST-1001", "item_name": "Beef Burrito", "is_available": true}
-{"_id": "MENU-010005", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "24.58"}, "restaurant_id": "REST-1001", "item_name": "Chicken Tikka Masala", "is_available": true}
-{"_id": "MENU-010006", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "19.88"}, "restaurant_id": "REST-1001", "item_name": "Pad Thai", "is_available": true}
-{"_id": "MENU-010007", "category": "starter", "is_vegetarian": false, "price": {"$numberDecimal": "10.07"}, "restaurant_id": "REST-1001", "item_name": "Caesar Salad", "is_available": true}
-{"_id": "MENU-010008", "category": "dessert", "is_vegetarian": true, "price": {"$numberDecimal": "6.64"}, "restaurant_id": "REST-1001", "item_name": "Gelato Scoop", "is_available": true}
-{"_id": "MENU-010009", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "9.61"}, "restaurant_id": "REST-1001", "item_name": "Churros", "is_available": true}
-{"_id": "MENU-010010", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "14.38"}, "restaurant_id": "REST-1001", "item_name": "Grilled Salmon Bowl", "is_available": true}
-{"_id": "MENU-010011", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.75"}, "restaurant_id": "REST-1001", "item_name": "Margherita Pizza", "is_available": false}
-{"_id": "MENU-010012", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "11.52"}, "restaurant_id": "REST-1001", "item_name": "New York Cheesecake", "is_available": true}
-{"_id": "MENU-010013", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "2.53"}, "restaurant_id": "REST-1001", "item_name": "Sparkling Water", "is_available": true}
-{"_id": "MENU-010014", "category": "starter", "is_vegetarian": true, "price": {"$numberDecimal": "10.21"}, "restaurant_id": "REST-1001", "item_name": "Chicken Wings", "is_available": true}
-{"_id": "MENU-010015", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.09"}, "restaurant_id": "REST-1001", "item_name": "Fettuccine Alfredo", "is_available": true}
-{"_id": "MENU-010016", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "15.01"}, "restaurant_id": "REST-1182", "item_name": "Grilled Salmon Bowl", "is_available": true}
-{"_id": "MENU-010017", "category": "drink", "is_vegetarian": true, "price": {"$numberDecimal": "2.68"}, "restaurant_id": "REST-1001", "item_name": "Iced Green Tea", "is_available": true}
-{"_id": "MENU-010018", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "21.76"}, "restaurant_id": "REST-1033", "item_name": "Grilled Salmon Bowl", "is_available": false}
-{"_id": "MENU-010019", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "16.27"}, "restaurant_id": "REST-1236", "item_name": "Classic Cheeseburger", "is_available": true}
-{"_id": "MENU-010020", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "23.26"}, "restaurant_id": "REST-1207", "item_name": "Veggie Burrito Bowl", "is_available": true}
-{"_id": "MENU-010021", "category": "main", "is_vegetarian": true, "price": {"$numberDecimal": "20.14"}, "restaurant_id": "REST-1152", "item_name": "Margherita Pizza", "is_available": true}
-{"_id": "MENU-010022", "category": "dessert", "is_vegetarian": false, "price": {"$numberDecimal": "10.24"}, "restaurant_id": "REST-1001", "item_name": "Tiramisu", "is_available": true}
-{"_id": "MENU-010023", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "21.78"}, "restaurant_id": "REST-1136", "item_name": "Chicken Tikka Masala", "is_available": true}
-{"_id": "MENU-010024", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "4.25"}, "restaurant_id": "REST-1001", "item_name": "Mango Lassi", "is_available": false}
-{"_id": "MENU-010025", "category": "starter", "is_vegetarian": true, "price": {"$numberDecimal": "9.92"}, "restaurant_id": "REST-1001", "item_name": "Bruschetta", "is_available": true}
-{"_id": "MENU-010026", "category": "drink", "is_vegetarian": false, "price": {"$numberDecimal": "4.85"}, "restaurant_id": "REST-1001", "item_name": "Fresh Lemonade", "is_available": true}
-{"_id": "MENU-010027", "category": "main", "is_vegetarian": false, "price": {"$numberDecimal": "25.40"}, "restaurant_id": "REST-1086", "item_name": "Beef Burrito", "is_available": true}
+
+{"_id":"MENU-010028","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"280.00"},"restaurant_id":"REST-1002","item_name":"Masala Dosa","is_available":true}
+{"_id":"MENU-010029","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"350.00"},"restaurant_id":"REST-1003","item_name":"Masala Dosa","is_available":true}
+{"_id":"MENU-010030","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"120.00"},"restaurant_id":"REST-1004","item_name":"Benne Masala Dosa","is_available":true}
+{"_id":"MENU-010031","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"450.00"},"restaurant_id":"REST-1005","item_name":"Chicken Steak","is_available":true}
+{"_id":"MENU-010032","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"220.00"},"restaurant_id":"REST-1006","item_name":"Donne Chicken Biryani","is_available":true}
+{"_id":"MENU-010033","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"320.00"},"restaurant_id":"REST-1007","item_name":"Andhra Chicken Biryani","is_available":true}
+{"_id":"MENU-010034","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"280.00"},"restaurant_id":"REST-1008","item_name":"Meghana Special Chicken Biryani","is_available":true}
+{"_id":"MENU-010035","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"250.00"},"restaurant_id":"REST-1009","item_name":"Chicken Kebab","is_available":true}
+{"_id":"MENU-010036","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"450.00"},"restaurant_id":"REST-1010","item_name":"Wood Fired Pizza","is_available":true}
+{"_id":"MENU-010037","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"550.00"},"restaurant_id":"REST-1011","item_name":"Karnataka Thali","is_available":true}
+{"_id":"MENU-010038","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"850.00"},"restaurant_id":"REST-1012","item_name":"Coastal Fish Curry","is_available":true}
+{"_id":"MENU-010039","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"650.00"},"restaurant_id":"REST-1013","item_name":"Grilled Steak","is_available":true}
+{"_id":"MENU-010040","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"750.00"},"restaurant_id":"REST-1014","item_name":"Vegetable Sushi","is_available":true}
+{"_id":"MENU-010041","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"950.00"},"restaurant_id":"REST-1015","item_name":"Margherita Pizza","is_available":true}
+{"_id":"MENU-010042","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"1100.00"},"restaurant_id":"REST-1016","item_name":"Thai Green Curry","is_available":true}
+{"_id":"MENU-010043","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"1200.00"},"restaurant_id":"REST-1017","item_name":"Chicken Tikka","is_available":true}
+{"_id":"MENU-010044","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"650.00"},"restaurant_id":"REST-1018","item_name":"Paneer Butter Masala","is_available":true}
+{"_id":"MENU-010045","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"450.00"},"restaurant_id":"REST-1019","item_name":"Chicken Curry","is_available":true}
+{"_id":"MENU-010046","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"1800.00"},"restaurant_id":"REST-1020","item_name":"Seasonal Vegetarian Tasting Menu","is_available":true}
+{"_id":"MENU-010047","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"180.00"},"restaurant_id":"REST-1021","item_name":"Jolada Rotti Meal","is_available":true}
+{"_id":"MENU-010048","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"220.00"},"restaurant_id":"REST-1022","item_name":"Ragi Mudde Meal","is_available":true}
+{"_id":"MENU-010049","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"380.00"},"restaurant_id":"REST-1023","item_name":"Kerala Fish Curry","is_available":true}
+{"_id":"MENU-010050","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"420.00"},"restaurant_id":"REST-1024","item_name":"Mangalorean Fish Fry","is_available":true}
+{"_id":"MENU-010051","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"320.00"},"restaurant_id":"REST-1025","item_name":"Andhra Chicken Meals","is_available":true}
+{"_id":"MENU-010052","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"350.00"},"restaurant_id":"REST-1026","item_name":"Kerala Vegetable Stew","is_available":true}
+{"_id":"MENU-010053","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"420.00"},"restaurant_id":"REST-1027","item_name":"Burmese Khao Suey","is_available":true}
+{"_id":"MENU-010054","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"380.00"},"restaurant_id":"REST-1028","item_name":"Vietnamese Pho","is_available":true}
+{"_id":"MENU-010055","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"520.00"},"restaurant_id":"REST-1029","item_name":"Vegetable Ramen","is_available":true}
+{"_id":"MENU-010056","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"450.00"},"restaurant_id":"REST-1030","item_name":"Salmon Sushi Roll","is_available":true}
+{"_id":"MENU-010057","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"350.00"},"restaurant_id":"REST-1031","item_name":"Naga Pork Curry","is_available":true}
+{"_id":"MENU-010058","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"320.00"},"restaurant_id":"REST-1032","item_name":"Thai Vegetable Curry","is_available":true}
+{"_id":"MENU-010059","category":"main","is_vegetarian":false,"price":{"$numberDecimal":"380.00"},"restaurant_id":"REST-1033","item_name":"Bengali Fish Curry","is_available":true}
+{"_id":"MENU-010060","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"280.00"},"restaurant_id":"REST-1034","item_name":"Kerala Appam and Stew","is_available":true}
+{"_id":"MENU-010061","category":"main","is_vegetarian":true,"price":{"$numberDecimal":"300.00"},"restaurant_id":"REST-1035","item_name":"Kerala Vegetable Biryani","is_available":true}
